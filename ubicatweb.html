@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ubicat</title>
+
+<style>
+:root{
+  --color-principal:#58a89f;
+  --color-secundario:#47c2bf;
+  --color-blanco:#fefefe;
+  --color-contraste:#0f2334;
+}
+
+/* reset basico */
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family:Segoe UI,Tahoma,sans-serif;
+  background:var(--color-blanco);
+  color:var(--color-contraste);
+  line-height:1.6;
+}
+
+h1,h2,h3{margin-bottom:15px; font-weight:bold;}
+p{margin-bottom:15px}
+
+/* header */
+header{
+  text-align:center;
+  background:var(--color-principal);
+  color:var(--color-blanco);
+  padding:35px 15px;
+}
+header img{
+  max-width:130px;
+  border-radius:50%;
+  background:#fff;
+  margin-bottom:10px;
+  padding:7px;
+  transition:.3s;
+}
+header img:hover{transform:scale(1.07)}
+
+/* nav */
+nav{
+  background:var(--color-secundario);
+  text-align:center;
+  padding:12px;
+  position:sticky;top:0;z-index:10;
+}
+nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:1.05em;
+  transition:.3s;
+}
+nav a:hover{color:var(--color-contraste)}
+
+/* secciones */
+section{
+  padding:55px 18px;
+  margin:auto;
+  max-width:1080px;
+  text-align:center;
+}
+section:nth-child(even){background:#f0fafa}
+
+/* cards */
+.cards{
+  margin-top:30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:22px;
+  box-shadow:0 4px 10px rgba(0,0,0,.1);
+  transition:.3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+
+/* boton */
+.btn{
+  background:var(--color-principal);
+  color:#fff;
+  border-radius:28px;
+  padding:11px 24px;
+  font-weight:bold;
+  text-decoration:none;
+  display:inline-block;
+  margin-top:12px;
+  transition:.3s;
+}
+.btn:hover{background:var(--color-contraste)}
+
+/* footer */
+footer{
+  text-align:center;
+  background:var(--color-contraste);
+  color:#fff;
+  padding:25px 12px;
+}
+footer .social{margin-top:10px}
+footer .social a{
+  margin:0 10px;
+  font-size:1.5em;
+  color:#fff;
+  text-decoration:none;
+  transition:.3s;
+}
+footer .social a:hover{color:var(--color-secundario)}
+</style>
+</head>
+
+<body>
+<header>
+  <img src="https://i.imgur.com/sJtHX3B.png">
+  <h1>Ubicat</h1>
+  <p>Cuidando lo que más quieres</p>
+</header>
+
+<nav>
+  <a href="#quienes">¿Quiénes somos?</a>
+  <a href="#quehacemos">¿Qué hacemos?</a>
+  <a href="#productos">Productos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="quienes">
+  <h2 style="color:var(--color-principal);">¿Quiénes somos?</h2>
+  <p>En <strong style="color:var(--color-principal)">Ubicat</strong> somos una empresa enfocada en la <span style="color:var(--color-secundario);font-weight:bold">seguridad</span> de tus mascotas.  
+  Diseñamos collares con <span style="color:var(--color-secundario);font-weight:bold">GPS</span> para que siempre sepas dónde están tus compañeros peludos.</p>
+  <p>Nuestro objetivo es evitar pérdidas y darte <span style="color:var(--color-principal);font-weight:bold">tranquilidad</span>. Aunque trabajamos mucho para gatos, también tenemos opciones para <span style="color:var(--color-contraste);font-weight:bold">perros u otras mascotas</span> que usen collar.</p>
+  <p><em style="color:var(--color-contraste);font-weight:bold">Tu tranquilidad es nuestra misión</em>, porque creemos que el amor y la tecnología pueden ir de la mano.</p>
+</section>
+
+<section id="quehacemos">
+  <h2>¿Qué hacemos?</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Seguridad</h3>
+      <p>Productos diseñados para cuidar de tu mascota.</p>
+    </div>
+    <div class="card">
+      <h3>Tecnología</h3>
+      <p>Innovación que te mantiene conectado con tu amigo.</p>
+    </div>
+    <div class="card">
+      <h3>Confianza</h3>
+      <p>Porque ellos merecen lo mejor y tú, tranquilidad.</p>
+    </div>
+  </div>
+</section>
+
+<section id="productos">
+  <h2>Productos</h2>
+  <p>Muy pronto: collares inteligentes, accesorios y más.</p>
+  <a href="#contacto" class="btn">Contáctanos</a>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Puedes escribirnos a nuestro correo o redes sociales.</p>
+  <a href="mailto:ubicatcontactos@gmail.com" class="btn">Escríbenos</a>
+</section>
+
+<footer>
+  <p>&copy;2025 Ubicat - Todos los derechos reservados.</p>
+  <div class="social">
+    <a href="#">🐦</a>
+    <a href="#">📘</a>
+    <a href="#">📷</a>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
